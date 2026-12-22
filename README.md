@@ -1,8 +1,5 @@
-# Fernando Medeiros
+Hi, I'm Fernando. I write Rust and C at [Yuca](https://yuca.gg), where we build blocks for Solana validators.
 
-I work on low-latency systems for Solana at [Yuca](https://yuca.gg), mostly validator clients and block building, in Rust and C.
+I work on our two validator clients, [FireYuca](https://github.com/yuca-gg/fireyuca) (a Firedancer fork) and [AgaveYuca](https://github.com/yuca-gg/agaveyuca) (a jito-solana fork). When it's your turn to lead, a Yuca builder makes the block. If the builder drops, your validator goes back to making its own.
 
-- [FireYuca](https://github.com/yuca-gg/fireyuca): Firedancer with the Yuca leader client. A Yuca builder builds the block in your leader slots, and the validator goes back to its own block production if the builder drops.
-- [AgaveYuca](https://github.com/yuca-gg/agaveyuca): the same client on jito-solana.
-
-The [operator docs](https://yuca-gg.github.io/docs/) explain how to run both.
+If you run a validator, the [docs](https://yuca-gg.github.io/docs/) show how to set up either one.
